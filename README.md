@@ -44,12 +44,12 @@ I currently serve as a tech lead in Platform SWE and Product/Enabling/Platform S
 
 - REST, gRPC を使用した **マイクロサービスアーキテクチャ**
 - サービスメッシュとプロキシ（**Istio**⛵️🐬 ← 推し🫶🏻, **Envoy**, **Nginx**）
-- CI/CD（**Argo CD**, **GitLab CI** など）
+- CI/CD（**Argo CD**, **GitLab CI**, **CircleCI**）
 - クラウドインフラ（**AWS**, **Google Cloud**）
 - OS（**Linux**, **CentOS**）
 - IaC
-  - コンテナ（**Kubernetes**, **Helm**, **Karpenter**）
-  - クラウドインフラ（**Terraform**）
+  - コンテナ（**Kubernetes**, **Helm**）
+  - クラウドインフラ（**Terraform**, **Karpenter**）
   - サーバー（**Ansible**, **Packer**）
 - オブザーバビリティー
   - ログ（**Fluent Bit**）
