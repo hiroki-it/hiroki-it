@@ -47,8 +47,15 @@ I currently serve as a tech lead in Platform SWE and Product/Enabling/Platform S
 - CI/CD（**Argo CD**, **GitLab CI** など）
 - クラウドインフラ（**AWS**, **Google Cloud**）
 - OS（**Linux**, **CentOS**）
-- IaC（**Kubernetes**, **Terraform**, **Helm**, **Karpenter**, **Ansible**, **Packer** など）
-- オブザーバビリティー（**Fluent Bit**, **Grafana**, **Prometheus**, 少し **OpenTelemetry**, **VictoriaMetrics**, **Datadog** など）
+- IaC
+  - コンテナ（**Kubernetes**, **Helm**, **Karpenter**）
+  - クラウドインフラ（**Terraform**）
+  - サーバー（**Ansible**, **Packer**）
+- オブザーバビリティー
+  - ログ（**Fluent Bit**）
+  - メトリクス（**Prometheus**, **VictoriaMetrics**）
+  - トレース（少し **OpenTelemetry**）
+  - 可視化（**Grafana**, **Datadog**）
 - インシデント管理（少し **PagerDuty**）
 
 ### <ins>SWE として</ins>
