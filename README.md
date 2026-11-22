@@ -93,7 +93,7 @@ I currently serve as a tech lead in Platform SWE and Product/Enabling/Platform S
 - ストレージ（**MySQL**, **Redis**, **AWS S3**, **AWS DynamoDB**）
 - AI エージェント駆動開発
   - 調査と実装（**Claude Code**, **Claude Code CI/CD**）
-  - レビュー（**OpenHands**、**PR-Agent**）
+  - レビュー（**OpenHands**, **PR-Agent**）
 
 <br>
 
