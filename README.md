@@ -6,19 +6,15 @@
 
 ### <ins>日本語</ins>
 
-大学院にて、データサイエンス分野の研究に取り組みました！
+フィンテックドメインで、Platform SWE や Product・Enabling・Platform SRE として、マイクロサービスアーキテクチャに関するテックリードを担当しています！
 
-その後、BtoC Web サービス企業に入社しました！複数プロダクトの Product SWE としてドメイン駆動設計に取り組み、また、複数プロダクトの Product SRE として CI/CD・IaC・クラウドインフラ・オブザーバビリティー領域での開発や SRE チームの拡大に貢献しました！
-
-現職ではフィンテックドメインで、Platform SWE や Product・Enabling・Platform SRE として、マイクロサービスアーキテクチャに関するテックリードを担当しています！サービスメッシュ・マイクロサービス・CI/CD・IaC・マルチクラウドインフラ・オブザーバビリティー領域で、ステークホルダーとの組織横断的な合意形成、技術的な意思決定の推進、ミッションクリティカル要件を満たすプロダクト開発のリードに取り組んでいます！👊🔥
+サービスメッシュ・マイクロサービス・CI/CD・IaC・マルチクラウドインフラ・オブザーバビリティー領域で、ステークホルダーとの組織横断的な合意形成、技術的な意思決定の推進、ミッションクリティカル要件を満たすプロダクト開発のリードに取り組んでいます！👊🔥
 
 ### <ins>English</ins>
 
-After conducting research in data science at graduate school!
+In the fintech domain, I serve as a Tech Lead for microservices architecture as a Platform SWE and across Product・Enabling・Platform SRE roles!
 
-I joined a B2C web services company, and then worked on DDD as Product SWE! I contributed to CI/CD, IaC, cloud infrastructure, observability as Product SRE, and growth of SRE Team!
-
-I currently serve as a tech lead in Platform SWE and Product/Enabling/Platform SRE roles, focusing on microservices architectures in the fintech domain. In service meshes, microservices, CI/CD, IaC, multicloud infrastructure, and observability, I build cross-functional consensus with stakeholders, drive team decision-making, and lead the development of systems that meet mission-critical requirements! 👊🔥
+Across service mesh・microservices・CI/CD・IaC・multicloud infrastructure・observability, I work on driving cross-organizational alignment with stakeholders, leading technical decision-making, and spearheading product development that meets mission-critical requirements!👊🔥
 
 <br>
 
