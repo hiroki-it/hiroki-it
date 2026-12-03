@@ -8,6 +8,8 @@
   - [SWE として](#as-swe)
 - [🔗 関連リンク / Links](#links)
 
+<br>
+
 <a id="about-me"></a>
 
 ## ⛵️ 自己紹介 / About me 🐬
