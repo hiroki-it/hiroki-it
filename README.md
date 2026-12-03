@@ -3,10 +3,10 @@
 ## 目次
 
 - [⛵️ 自己紹介 / About me 🐬](#about-me)
-- [💼 実務経験 / Work Experience](#work-experience)
+- [💼 実務経験](#work-experience)
   - [SRE として](#as-sre)
   - [SWE として](#as-swe)
-- [🔗 関連リンク / Links](#links)
+- [🔗 関連リンク](#links)
 
 <br>
 
@@ -30,7 +30,7 @@ Across service mesh・microservices・CI/CD・IaC・multicloud infrastructure・
 
 <a id="work-experience"></a>
 
-## 💼 実務経験 / Work Experience（2026 年時点）
+## 💼 実務経験（2026 年時点）
 
 <a id="as-sre"></a>
 
@@ -111,7 +111,7 @@ Across service mesh・microservices・CI/CD・IaC・multicloud infrastructure・
 
 <a id="links"></a>
 
-## 🔗 関連リンク / Links
+## 🔗 関連リンク
 
 - 🫶🏻 [魂の書籍執筆（推しに人生賭けろ！）/ Published Books](https://www.amazon.co.jp/stores/author/B0DTK474CL/about)
 - 💼 [LinkedIn（経歴／現場実績）](https://www.linkedin.com/in/h-hasegawa/)
