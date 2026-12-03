@@ -1,6 +1,14 @@
 # I'm Hiroki Hasegawa!
 
-<br>
+## 目次
+
+- [⛵️ 自己紹介 / About me 🐬](#about-me)
+- [💼 実務経験 / Work Experience](#work-experience)
+  - [SRE として](#as-sre)
+  - [SWE として](#as-swe)
+- [🔗 関連リンク / Links](#links)
+
+<a id="about-me"></a>
 
 ## ⛵️ 自己紹介 / About me 🐬
 
@@ -18,7 +26,11 @@ Across service mesh・microservices・CI/CD・IaC・multicloud infrastructure・
 
 <br>
 
+<a id="work-experience"></a>
+
 ## 💼 実務経験 / Work Experience（2026 年時点）
+
+<a id="as-sre"></a>
 
 ### <ins>SRE として</ins>
 
@@ -53,6 +65,8 @@ Across service mesh・microservices・CI/CD・IaC・multicloud infrastructure・
   - トレース（少し **OpenTelemetry**）
   - 可視化（**Grafana**, **Datadog**）
 - インシデント管理（少し **PagerDuty**）
+
+<a id="as-swe"></a>
 
 ### <ins>SWE として</ins>
 
@@ -92,6 +106,8 @@ Across service mesh・microservices・CI/CD・IaC・multicloud infrastructure・
   - レビュー（**OpenHands**, **PR-Agent**）
 
 <br>
+
+<a id="links"></a>
 
 ## 🔗 関連リンク / Links
 
