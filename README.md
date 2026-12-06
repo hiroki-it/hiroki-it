@@ -22,7 +22,7 @@
 
 ### <ins>English</ins>
 
-In the fintech domain, I serve as a Tech Lead for microservices architecture as a Platform SWE and across Product・Enabling・Platform SRE roles!
+In the fintech domain, I serve as a Tech Lead for microservices architecture as a SWE (Platform) and across SRE (Product・Enabling・Platform) roles! 
 
 Across service mesh・microservices・CI/CD・IaC・multicloud infrastructure・observability, I work on driving cross-organizational alignment with stakeholders, leading technical decision-making, and spearheading product development that meets mission-critical requirements!👊🔥
 
