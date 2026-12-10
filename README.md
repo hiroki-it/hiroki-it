@@ -67,6 +67,7 @@ Across service mesh・microservices・CI/CD・IaC・multicloud infrastructure・
   - トレース（少し **OpenTelemetry**）
   - 可視化（**Grafana**, **Datadog**）
 - インシデント管理（少し **PagerDuty**）
+- ビジネスインテリジェンス（少し **Redash**）
 
 <a id="as-swe"></a>
 
